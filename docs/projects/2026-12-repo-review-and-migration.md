@@ -17,6 +17,7 @@ Claude builds the new repo's files on a branch (step B1 in §5). Your first step
 - [2026-12-12] [DECIDED] Jared accepted all five defaults below ("defaults OK", in chat).
 - [2026-12-12] [DECIDED] No custom domain. Stay on GitHub's free address and move before the outreach, not after the election ("Free, move early", in chat). Rows 2 and 3 show the change.
 - [2026-12-12] [REJECTED] Buying a custom domain before the outreach. Not needed if the move happens first.
+- [2026-12-12] [DECIDED] Refinement of decision 5 while building B1: design specs and plans in `docs/superpowers/` stay public (code comments cite them), and FOIA letters already filed stay public (the site links to one). Unsent drafts, research and screenshots go private.
 
 | # | Decision | Decided | Why |
 |---|---|---|---|
@@ -99,8 +100,9 @@ Facts checked against the Claude Code docs on 2026-12-11.
 | **`data/smart_streets_violations.csv`** | **✗** | | ✓ keep your own copy on disk. Build the summary table from it (December review Phase 2). |
 | `docs/foia/` program docs | ✓ with your personal email removed | | |
 | `docs/foia/log.md` | ✓ with your personal email removed | | |
-| `docs/outbox/` | `README.md` only (the convention) | ✓ all drafts | |
-| `docs/research/` (incl. `2026-12-review/`), `docs/superpowers/`, `docs/screenshots/`, `project-context/` | | ✓ | |
+| `docs/outbox/` | `README.md`, plus FOIA letters already sent, answered or closed (public record; the site links to one) | ✓ unsent drafts | |
+| `docs/superpowers/specs/`, `docs/superpowers/plans/` | ✓ (code comments cite them as design docs) | | |
+| `docs/research/` (incl. `2026-12-review/`), `docs/superpowers/cost-savings-orchestration.md`, `docs/screenshots/` | | ✓ | |
 | `docs/projects/` | ✓ public proposals only | ✓ the rest | |
 | `STATUS.md` | ✓ | | |
 | Old git history (315 commits, 46 MB) | | | ✓ in the archived old repo |
@@ -127,10 +129,10 @@ Make a **new repo with one fresh starting commit**. Keep the old repo, archived,
 
 | Step | Who | What | Time |
 |---|---|---|---|
-| B1 | Claude | Build the new tree on a branch in the old repo: §4 table, rewritten `CLAUDE.md`, `SECURITY.md`, `CODEOWNERS`, the issue-form fields, bare `#NN` rewritten. Change `SITE_BASE_URL` and the 13 files to `jartinator.github.io/on-your-left`, then regenerate the API, `llms.txt`, sitemap, and skill. Both test suites pass. You review it as a normal pull request, but **do not merge it**. | your review: 45 min |
+| B1 | Claude | **Done 2026-12-12: branch `migration/on-your-left-tree`**, built by [`2026-12-migration/build_new_tree.py`](2026-12-migration/build_new_tree.py). Build the new tree on a branch in the old repo: §4 table, rewritten `CLAUDE.md`, `SECURITY.md`, `CODEOWNERS`, the issue-form fields, bare `#NN` rewritten. Change `SITE_BASE_URL` and the 13 files to `jartinator.github.io/on-your-left`, then regenerate the API, `llms.txt`, sitemap, and skill. Both test suites pass. You review it as a normal pull request, but **do not merge it**. | your review: 45 min |
 | B2 | **Jared** | Set your git email to your GitHub "noreply" address for the new repo. | 2 min |
 | B3 | **Jared** | Create the empty public repo `jartinator/on-your-left`. Or say "create it" in chat and Claude does it. | 2 min |
-| B4 | Claude, after your OK | Push the B1 tree as one commit, with a message linking the old repo's last commit. Create the private notes repo `on-your-left-notes` the same way. | — |
+| B4 | Claude, after your OK | Rerun the builder on the latest main (so nothing merged since B1 is lost), then push the result as one commit, with a message linking the old repo's last commit. Create the private notes repo `on-your-left-notes` the same way. | — |
 | B5 | Claude, after your OK | Copy labels (`gh label clone`). Transfer the open issues (`gh issue transfer`), including tracker #33. Transferred issues get new numbers. Then update the tracker number in `CLAUDE.md`, the board skill, the pull request template, and `ISSUE_TEMPLATE/config.yml`. Add the new repo to project board 1. | — |
 | B6 | **Jared** | Settings in the new repo (checklist below). | 30 min |
 | B7 | **Jared** | Make the token for the self-merging refresh (Phase 1 of the December review), scoped to the new repo. Add it as a secret. | 10 min |
