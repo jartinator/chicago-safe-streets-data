@@ -204,8 +204,10 @@ and degrade to a stub or an honest gap rather than failing the run. Do not
 two dated snapshots. That is not a bug.
 
 **Size budgets are enforced at build time**, not just in CI:
-`API_SIZE_BUDGET_BYTES` is 100,000 and `API_CRASH_SLICE_BUDGET_BYTES` is
-150,000. `wards/index.json` is the tight one at **58,733 bytes** — check the
+`API_SIZE_BUDGET_BYTES` is 100,000 and hard-fails. `API_CRASH_SLICE_BUDGET_BYTES`
+is 150,000 and is a **target only**: crash slices grow forever, so going over
+prints a `SIZE WARNING` and the refresh opens an issue instead of failing (the
+hard stop froze the site Aug–Nov 2026). Any file at 80% of its budget warns too. `wards/index.json` is the tight one at **58,733 bytes** — check the
 headroom before adding a per-ward field, and expect a per-record caveat there
 to need the shared-map form rather than an inline block.
 

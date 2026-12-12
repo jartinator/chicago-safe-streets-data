@@ -176,6 +176,16 @@ def test_invalid_json_fails_naming_file(tmp_path, monkeypatch):
     assert "not valid JSON" in str(excinfo.value)
 
 
+def test_crash_slice_over_budget_warns_and_passes(tmp_path, monkeypatch, capsys):
+    api_dir, schemas_dir = _setup(tmp_path, monkeypatch)
+    monkeypatch.setattr(check_api, "API_CRASH_SLICE_BUDGET_BYTES", 5)
+    (api_dir / "crashes").mkdir()
+    (api_dir / "crashes" / "ward-27.json").write_text("0123456789")
+    check_api._check_size_budgets()  # must not raise
+    out = capsys.readouterr().out
+    assert "WARN: site/api/v1/crashes/ward-27.json" in out
+
+
 def test_size_budget_failure_names_file_and_budget(tmp_path, monkeypatch):
     api_dir, schemas_dir = _setup(tmp_path, monkeypatch)
     _write_schema(schemas_dir, "index.schema.json")

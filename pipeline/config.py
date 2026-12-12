@@ -449,10 +449,14 @@ SKILL_ENTRY_URL = f"{SITE_BASE_URL}/skills/{SKILL_NAME}/SKILL.md"
 # a cold agent reaching a cited answer in <=3 fetches of <100 KB each.
 API_SIZE_BUDGET_BYTES = 100_000
 # Crash slices (site/api/v1/crashes/ward-NN.json) are columnar rows, not prose,
-# and the worst ward (27, 1,187 crashes) needs more headroom than a hand-
-# written endpoint ever would — this budget applies to that one family only,
-# everything else still enforces API_SIZE_BUDGET_BYTES.
+# and they hold every crash since 2017, so they only ever grow. For that one
+# family the budget is a TARGET: going over it prints a SIZE WARNING and never
+# fails the build (a 159 KB ward-27 slice blocked every refresh from Aug to
+# Nov 2026). Everything else still hard-fails at API_SIZE_BUDGET_BYTES.
 API_CRASH_SLICE_BUDGET_BYTES = 150_000
+# Any file at or above this share of its budget prints a SIZE WARNING, so the
+# refresh workflow can open an issue long before a hard limit is reached.
+SIZE_WARN_FRACTION = 0.8
 # crash_id in the source data is a 128-hex-char string; emitting it in full in
 # every row of every ward file wastes bytes for no agent-facing benefit, so
 # crash slices truncate to this many leading hex chars (falling back to the

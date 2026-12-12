@@ -171,12 +171,17 @@ def _check_schema_conformance(registry, schemas_by_id, base_url):
 
 
 def _check_size_budgets():
-    """Check 2: no committed file exceeds its size budget."""
+    """Check 2: no committed file exceeds its size budget. Crash slices only
+    grow, so for them the budget is a target: over it prints a WARN line and
+    passes (same rule as emit_api._enforce_budget)."""
     checked = 0
     for path, rel in _all_files(API_DIR):
         size = path.stat().st_size
         budget = _budget_for(rel)
-        if size > budget:
+        if size > budget and rel.startswith("crashes/"):
+            print(f"WARN: site/api/v1/{rel} is {size:,} bytes, over the "
+                  f"API_CRASH_SLICE_BUDGET_BYTES target of {budget:,} bytes.")
+        elif size > budget:
             budget_name = ("API_CRASH_SLICE_BUDGET_BYTES" if rel.startswith("crashes/")
                           else "API_SIZE_BUDGET_BYTES")
             sys.exit(

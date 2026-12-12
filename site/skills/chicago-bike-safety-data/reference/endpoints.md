@@ -8,7 +8,7 @@ matching human page, the methodology link, and its own JSON Schema URL.
 
 Get every file's size from `bytes_approx` in `index.json` — `bytes_approx_max`
 for a family. It is recomputed every build; never restate a size from prose.
-The published cap is 100,000 bytes per file, 150,000 for crash slices.
+The published cap is 100,000 bytes per file. Crash slices aim for 150,000 bytes, but the largest wards can exceed it, so check `bytes_approx_max` before fetching one.
 
 ---
 

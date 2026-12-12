@@ -18,6 +18,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write # failure / size-warning issues below; GitHub emails the repo owner
 
 concurrency:
   group: data-refresh
@@ -79,3 +80,33 @@ jobs:
           commit-message: "data: scheduled refresh from Chicago Data Portal"
           title: "data: scheduled weekly refresh"
           body-path: pr-body.md
+
+      - name: Open an issue if files are near their size limit
+        # emit_api.py prints "SIZE WARNING:" at 80% of a budget (crash slices
+        # may pass theirs; they only grow). One open issue at a time, no weekly nag.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          grep '^SIZE WARNING' refresh-log.txt > size-warnings.txt || exit 0
+          title="Data files near their size limit"
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number -q '.[0].number')
+          [ -n "$open" ] && exit 0
+          { echo "The weekly refresh flagged these files (run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID):"
+            echo; sed 's/^/- /' size-warnings.txt
+            echo; echo "Crash slices over target only warn. Any other file over 100% fails the build."; } > issue.md
+          gh issue create --title "$title" --body-file issue.md
+
+      - name: Open or update an issue when the refresh fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Data refresh failed"
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          { echo "The scheduled data refresh failed on $(date -u +%F): $run_url"
+            echo; echo "Last 40 lines of the pipeline log:"; echo; echo '```'
+            tail -n 40 refresh-log.txt 2>/dev/null || echo "(no log: the run failed before the pipeline started)"
+            echo '```'; } > fail.md
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number -q '.[0].number')
+          if [ -n "$open" ]; then gh issue comment "$open" --body-file fail.md
+          else gh issue create --title "$title" --body-file fail.md; fi

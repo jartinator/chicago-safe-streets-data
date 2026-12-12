@@ -1121,12 +1121,20 @@ def test_enforce_budget_crash_file_between_100kb_and_150kb_passes():
     emit_api._enforce_budget(written)  # must not raise
 
 
-def test_enforce_budget_crash_file_over_150kb_raises_naming_file():
-    written = {"crashes/ward-01.json": 160_000}
-    with pytest.raises(SystemExit) as excinfo:
-        emit_api._enforce_budget(written)
-    assert "crashes/ward-01.json" in str(excinfo.value)
-    assert "160,000" in str(excinfo.value)
+def test_enforce_budget_crash_file_over_150kb_warns_not_fails():
+    # Crash slices only grow; a hard stop here froze the site for 16 weeks.
+    written = {"crashes/ward-27.json": 160_000}
+    warnings = emit_api._enforce_budget(written)  # must not raise
+    assert len(warnings) == 1
+    assert "crashes/ward-27.json" in warnings[0]
+    assert "160,000" in warnings[0]
+
+
+def test_enforce_budget_warns_at_80_percent_of_any_budget():
+    written = {"citywide.json": 80_000, "wards/index.json": 79_999,
+               "crashes/ward-42.json": 120_000}
+    warnings = emit_api._enforce_budget(written)
+    assert [w.split()[2] for w in warnings] == ["citywide.json", "crashes/ward-42.json"]
 
 
 def test_enforce_budget_non_crash_file_still_fails_at_100kb():

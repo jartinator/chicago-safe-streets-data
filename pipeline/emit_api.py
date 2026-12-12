@@ -41,7 +41,7 @@ from collections import Counter, defaultdict
 from caveats import (AGENT_INSTRUCTION, CAVEAT_CONTRACT_VERSION, divvy_caveat,
                      mark_provisional_tail, monthly_caveat, pair, qualify,
                      rank_caveat, small_n_tags, trend_caveat, window_caveat)
-from config import (API_CRASH_SLICE_BUDGET_BYTES, API_SIZE_BUDGET_BYTES, API_VERSION,
+from config import (API_CRASH_SLICE_BUDGET_BYTES, API_SIZE_BUDGET_BYTES, API_VERSION, SIZE_WARN_FRACTION,
                     CONTRACT_VERSION, CRASH_ID_PREFIX_LEN, CRASH_START_DATE, SITE_API_DIR,
                     SITE_BASE_URL, SITE_DATA_DIR, SITE_DIR, SKILL_ENTRY_URL, SKILL_NAME)
 from socrata import write_json
@@ -1558,22 +1558,33 @@ def _load(name):
 
 
 def _enforce_budget(written):
-    """Hard-fail if any emitted file exceeds its size budget — that budget is
-    the whole point of this being an agent-sized API, not a mirror of
-    site/data/. Crash slices (crashes/ward-NN.json) are columnar rows, not
-    hand-written prose, and get the larger API_CRASH_SLICE_BUDGET_BYTES;
-    every other file keeps API_SIZE_BUDGET_BYTES. Budget chosen by relative
-    path prefix — simplest thing that works with only one oversized family.
+    """Check every emitted file against its size budget and return the
+    SIZE WARNING lines it printed.
+
+    Crash slices (crashes/ward-NN.json) only ever grow, so their budget
+    (API_CRASH_SLICE_BUDGET_BYTES) is a target: over it is a warning, never a
+    failure — a hard stop here froze the whole site for 16 weeks in 2026.
+    Every other file still hard-fails over API_SIZE_BUDGET_BYTES. Any file at
+    SIZE_WARN_FRACTION of its budget warns, so the refresh workflow can open
+    an issue years before a limit matters.
     """
+    warnings = []
     for path, size in written.items():
         is_crash_slice = path.startswith("crashes/")
         budget = API_CRASH_SLICE_BUDGET_BYTES if is_crash_slice else API_SIZE_BUDGET_BYTES
-        if size > budget:
-            budget_name = ("API_CRASH_SLICE_BUDGET_BYTES" if is_crash_slice
-                          else "API_SIZE_BUDGET_BYTES")
+        budget_name = ("API_CRASH_SLICE_BUDGET_BYTES" if is_crash_slice
+                      else "API_SIZE_BUDGET_BYTES")
+        if size > budget and not is_crash_slice:
             raise SystemExit(
                 f"emit_api: {path} is {size:,} bytes, over the "
                 f"{budget_name} budget of {budget:,} bytes")
+        if size >= budget * SIZE_WARN_FRACTION:
+            warnings.append(
+                f"SIZE WARNING: {path} is {size:,} bytes, "
+                f"{size / budget:.0%} of the {budget_name} target of {budget:,} bytes")
+    for line in warnings:
+        print(line)
+    return warnings
 
 
 def _enforce_llms_txt_budget(llms_txt):
