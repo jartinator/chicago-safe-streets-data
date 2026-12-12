@@ -1,22 +1,22 @@
 # GitHub setup review and migration plan (December 2026)
 
 **Date:** 2026-12-11 · **Scope:** `jartinator/chicago-safe-streets-data` at `main` = `67b05d2`
-**Status:** plan only. Nothing here has been created, renamed, moved, or changed on GitHub.
+**Status:** decisions made 2026-12-12 (all five defaults accepted). Nothing has been created, renamed, moved, or changed on GitHub yet.
 **Inputs:** the December 2026 review (`docs/research/2026-12-review/REPORT.md` and `01-technical-audit.md`, untracked in the main checkout). This plan does not redo that review.
 
 ---
 
-## Next action for Jared (5 minutes)
+## Next action for Jared (15 minutes)
 
-Read the five decisions in §1 and reply with "defaults OK" or your changes. Every step after that waits for your answers.
+Pick and buy the domain (Phase A1 in §5). Phase A2–A4 follow from it.
 
 ---
 
-## 1. Five decisions for you
+## 1. Five decisions — DECIDED 2026-12-12
 
-If you don't answer, the default applies. Nothing on GitHub changes until you answer.
+- [2026-12-12] [DECIDED] Jared accepted all five defaults below ("defaults OK", in chat).
 
-| # | Decision | Default | Why |
+| # | Decision | Decided | Why |
 |---|---|---|---|
 | 1 | **New repo name** | **`on-your-left`** → `jartinator.github.io/on-your-left/` | Short. Matches the site's name. The description and topics can say "Chicago bike-safety data". With a custom domain (decision 2), visitors never see the repo name. |
 | 2 | **Buy a custom domain?** | **Yes, before the Phase 1 outreach messages go out.** You pick and buy it (about $15–70 a year). | Every move breaks `github.io` addresses. A domain you own stays the same through this move and any later one. Outreach to BikePAC, a reporter, and 50 ward offices should link to an address that will not change. |
