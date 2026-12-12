@@ -131,6 +131,9 @@ stage specifically:
 
 ## Ground rules for PRs
 
+- AI tools are welcome. You own every line you submit, whoever wrote it.
+  Say which tool you used in the PR, and run both test suites first.
+  Your agent's rules are in `AGENTS.md`.
 - Data-fetching modules stay deterministic. Analysis lives in `aggregate.py`.
 - Every new layer or metric carries a data-quality tier and a visible badge.
   No exceptions — that's the product's credibility.

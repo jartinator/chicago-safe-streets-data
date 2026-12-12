@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/routes-index.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/routes-index.schema.json",
   "title": "routes/index.json — all main bike routes' report cards",
   "description": "See build_routes_index() in pipeline/emit_api.py. pct_protected/crashes_total are genuinely ABSENT (not null) on trail lines (source == \"osm_trails\") — those stats are street-only in the source data. no_data is present and true only on lines with zero matched member segments this run (e.g. a stub trail roster entry OSM hasn't mapped yet); absent otherwise. pct_protected is null (rather than absent) on a street line that has no_data=true, since there are zero miles to compute a share over.",
   "type": "object",

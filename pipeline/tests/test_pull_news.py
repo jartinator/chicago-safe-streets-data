@@ -81,7 +81,7 @@ def test_build_feeds_resolves_google_links_after_dedup():
 
 def test_build_feeds_reports_resolution_count(capsys):
     # The "N/M google links resolved" line makes a resolution regression
-    # (issue #42) visible in every run's log:
+    # (issue jartinator/chicago-safe-streets-data#42) visible in every run's log:
     pull_news.build_feeds(
         [{"url": "g", "source": None, "kind": "google_news"}],
         fetch_fn=lambda url: GOOGLE_RSS,

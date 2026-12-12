@@ -1,11 +1,11 @@
 # Proposal: PeopleForBikes BNA data in OYL
 
 Builds on the source evaluation in
-`docs/research/followups/peopleforbikes-bna-evaluation.md` (access verified
+`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md` (access verified
 2026-07-13: unauthenticated JSON APIs + public GeoJSON file store). This
 document says what we would *build*. Status: **validated 2026-07-13** by a six-persona re-run of the
 user-needs study machinery — see the Validation outcome section below and
-`docs/research/user-needs/validation/pfb-bna/VERDICT.md`.
+`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/validation/pfb-bna/VERDICT.md`.
 
 ## What the source gives us, in one breath
 
@@ -91,7 +91,7 @@ Minneapolis, Seattle) with scores from the same run. No extra pulls.
 
 Six-persona re-run (US, ADV, WARD, CDOT, RIDER, ORG) reacting element by
 element; full transcripts, memos, and synthesis in
-`docs/research/user-needs/validation/pfb-bna/`.
+`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/validation/pfb-bna/`.
 
 | Element | Verdict | Required changes (abridged) |
 |---|---|---|

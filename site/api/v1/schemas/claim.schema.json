@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/claim.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/claim.schema.json",
   "title": "Caveat co-location contract (caveat_contract v1)",
   "description": "Shared $defs for the qualifier that must sit beside every quotable number in this API. See pipeline/caveats.py for the generators and pipeline/check_api.py Check 5 for enforcement. A number and the qualifier that makes it honest are the same object, or adjacent keys in one object — never one fetch apart, never one object apart. $ref'd by ward.schema.json, citywide.schema.json and wards-index.schema.json; fields are not duplicated inline elsewhere.",
 

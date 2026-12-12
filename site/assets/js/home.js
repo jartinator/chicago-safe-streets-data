@@ -107,7 +107,7 @@
     },
   ];
 
-  const SITE_ORIGIN = "https://jartinator.github.io/chicago-safe-streets-data";
+  const SITE_ORIGIN = "https://jartinator.github.io/on-your-left";
 
   function heroHTML() {
     const l = B.LINKS;

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/news.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/news.schema.json",
   "title": "news.json — recent bike/street safety news coverage",
   "description": "See build_news_api() in pipeline/emit_api.py.",
   "type": "object",

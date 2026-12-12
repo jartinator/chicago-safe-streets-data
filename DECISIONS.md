@@ -325,7 +325,7 @@ environment forced a deviation. Newest last.
 
 22. **Synthetic data never renders on a primary map surface, and synthetic
     renders are watermarked.** The user-needs study
-    (`docs/research/user-needs/REPORT-ux-proposal.md`, P2) found the mock
+    (`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/REPORT-ux-proposal.md`, P2) found the mock
     obstruction layer was the site's single biggest trust liability: all nine
     research personas distrusted it, and the recurring failure mode is that
     **tier badges don't survive screenshots** — a cropped image of a
@@ -491,7 +491,7 @@ environment forced a deviation. Newest last.
     from public RSS feeds (Streetsblog Chicago, Block Club Chicago's
     transportation category, a Google News search) and never article text —
     the licensing-safe subset confirmed in
-    docs/research/news-layer/evidence-feeds.md. Three calls made against the
+    https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/evidence-feeds.md. Three calls made against the
     obvious alternatives: (a) entity matching favors precision over recall
     (publisher tags first, honorific+surname or full-name for alderpersons,
     street-type suffix required for street names) because the validation
@@ -529,7 +529,7 @@ environment forced a deviation. Newest last.
 31. **PeopleForBikes BNA ships as a citywide scorecard only (B1) — the trend
     compares like with like, and last-place gets said out loud.** The
     validated integration proposal (docs/projects/pfb-bna-proposal.md;
-    six-persona verdict under docs/research/user-needs/validation/pfb-bna/)
+    six-persona verdict under https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/validation/pfb-bna/)
     approved four elements: the citywide card ships now, the ward access
     scores (B2) and segment stress cross-check (B3) are execution-planned but
     gated on a PFB redistribution-license answer tracked in Linear, and the
@@ -1103,7 +1103,7 @@ environment forced a deviation. Newest last.
     alone would reuse a stale cache after a runtime-dep bump.
 
     This was deferred once already, in the Phase 4 note in
-    `docs/superpowers/cost-savings-orchestration.md`, as "available as a
+    `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/superpowers/cost-savings-orchestration.md`, as "available as a
     standalone PR later." This is that PR.
 
     **Deliberately not done.** The UI tests (`tests/ui/*.test.js`, run under
@@ -1154,3 +1154,12 @@ environment forced a deviation. Newest last.
     YAML parses, the step order is confirmed, and the gate logic is verified;
     the live PR-creation path is not. That verification is filed on issue #33 as
     a human check for the October run, because nothing in CI will notice it.
+
+46. **The project moved to `jartinator/on-your-left` with a fresh history (2026-12).** The old repo,
+    `jartinator/chicago-safe-streets-data`, keeps the full history up to `3062d3b`, plus its issues and pull
+    requests. A fresh history leaves out `data/smart_streets_violations.csv`: its
+    82,880 per-ticket rows for individuals have no names, but a ticket number, time
+    and place may still identify a person. The file stays on the maintainer's disk
+    and is now `.gitignore`d. Research notes, unsent outbox drafts and screenshots
+    moved to a private notes repo; links to them point at the old repo, pinned to
+    `3062d3b`. Plan of record: the migration plan in the notes repo.

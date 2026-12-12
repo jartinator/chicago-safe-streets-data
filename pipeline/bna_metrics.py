@@ -2,7 +2,7 @@
 
 Pure functions over the raw/bna.json dict written by pull_bna.py — no I/O, no
 geo dependencies — so the copy rules from the validation verdict
-(docs/research/user-needs/validation/pfb-bna/VERDICT.md, B1) are testable:
+(https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/validation/pfb-bna/VERDICT.md, B1) are testable:
 context on the national average, reconciliation against our own crash data,
 anti-discouragement + OSM-currency language in the caveat.
 """

@@ -57,7 +57,7 @@ DIVVY_LICENSE = ("Divvy Data License Agreement (Lyft Bikes and Scooters, LLC; "
                 "divvybikes.com/data-license-agreement); derived analyses by "
                 "On Your Left!")
 ATTRIBUTION = ("On Your Left! — Chicago bike safety, on the record "
-              "(https://github.com/jartinator/chicago-safe-streets-data)")
+              "(https://github.com/jartinator/on-your-left)")
 
 # The canonical description of comparable_danger_score, verbatim wherever the
 # API describes that field (wards/index.json's note, each ward file's
@@ -1157,7 +1157,7 @@ _SKILL_STRINGS = {
         "The two copies are compared content-for-content by "
         "pipeline/tests/test_skill_publication.py, which fails CI if they "
         "differ."),
-    "repository": "https://github.com/jartinator/chicago-safe-streets-data",
+    "repository": "https://github.com/jartinator/on-your-left",
 }
 
 

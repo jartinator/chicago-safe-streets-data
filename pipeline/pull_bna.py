@@ -1,7 +1,7 @@
 """Pull the PeopleForBikes BNA / City Ratings citywide scorecard data.
 
 Three unauthenticated JSON endpoints on bna.peopleforbikes.org (survey in
-docs/research/followups/peopleforbikes-bna-evaluation.md): the Chicago
+https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md): the Chicago
 city-ratings record (score history back to 2023), the newest rating's detail
 (subscores + low/high-stress mileage), and the all-cities index (for the
 national-average and large-city-rank context the findings card carries).

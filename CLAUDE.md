@@ -25,7 +25,7 @@ project — possibly in a different worktree, which still counts.
 1. **Stop before editing.**
 2. **Move to an isolated git worktree** (this repo keeps them under
    `.claude/worktrees/`), or confirm with Jared that it's safe here.
-3. Run `/marge claim chicago-safe-streets-data "<what you're doing>"` so the
+3. Run `/marge claim on-your-left "<what you're doing>"` so the
    next session sees your task, not just your existence.
 
 The guard only **warns** — it never blocks. The older local guard

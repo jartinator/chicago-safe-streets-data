@@ -27,7 +27,7 @@ def _get(url, params, retries=4):
         try:
             resp = _SESSION.get(url, params=params, timeout=120)
         except requests.RequestException:
-            # Issue #56: retry on transient network errors (ReadTimeout, ConnectionError, etc.)
+            # Issue jartinator/chicago-safe-streets-data#56: retry on transient network errors (ReadTimeout, ConnectionError, etc.)
             if attempt == retries:
                 raise
             time.sleep(delay)

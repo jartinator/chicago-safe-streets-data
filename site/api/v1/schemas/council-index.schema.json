@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/council-index.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/council-index.schema.json",
   "title": "council/index.json — committee hearings and activity summary",
   "description": "See build_council_index() in pipeline/emit_api.py. hearings.source is present only when structured_data_available is true (the eLMS API was reachable this run); absent when it wasn't.",
   "type": "object",

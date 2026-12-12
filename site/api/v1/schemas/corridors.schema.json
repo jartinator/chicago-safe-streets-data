@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/corridors.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/corridors.schema.json",
   "title": "corridors.json — per-street corridor crash rates and hotspot intersections",
   "description": "See build_corridors_api() in pipeline/emit_api.py — both sections pass through site/data/corridors.json and site/data/intersections.json verbatim.",
   "type": "object",

@@ -34,7 +34,7 @@ def _registry():
 
 
 REGISTRY, SCHEMAS_BY_ID = _registry()
-BASE_SCHEMA_URL = "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas"
+BASE_SCHEMA_URL = "https://jartinator.github.io/on-your-left/api/v1/schemas"
 
 
 def assert_valid(payload, schema_name):

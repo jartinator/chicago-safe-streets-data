@@ -92,7 +92,7 @@
   const noData = `<span class="muted">no data this run</span>`;
   // One correction destination, on purpose (critique round-2 §3.5/§7.5) —
   // methodology.js's corrections link points at the same URL.
-  const DIVVY_ISSUES_URL = "https://github.com/jartinator/chicago-safe-streets-data/issues/new";
+  const DIVVY_ISSUES_URL = "https://github.com/jartinator/on-your-left/issues/new";
   const DIVVY_ATTRIBUTION = "On Your Left!, from Lyft's public Divvy trip export";
   function divvyFinePrint() {
     return `<div class="fine-print">${DIVVY_ATTRIBUTION} — ` +

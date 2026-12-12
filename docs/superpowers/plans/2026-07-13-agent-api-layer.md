@@ -2,7 +2,7 @@
 
 *Folded into the project 2026-07-13 from a standalone planning session
 ("scalable-quill"), reconciled against the current repo state and the
-user-needs study (`docs/research/user-needs/REPORT-ux-proposal.md`). The
+user-needs study (`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/REPORT-ux-proposal.md`). The
 original plan predates the trust-hardening and one-pager merges (#19/#20)
 and the gov-agent-layer work; where they conflicted, the current state
 supersedes — every such edit is marked **[folded]**.*
@@ -24,7 +24,7 @@ rule applies: agents get the same tier/caveat discipline humans get.
 - Scope: **full agent-first layer** — discovery docs + JSON Schemas + reshaped agent-sized data files.
 - Namespace: **new `site/api/v1/`** — a versioned "static API" folder, leaving the `site/data/` contract and front-end untouched. Pure additive.
 
-Base URL: `https://jartinator.github.io/chicago-safe-streets-data/api/v1/`. Design goal: a cold agent goes from "never seen this site" to a cited answer in ≤3 fetches of <100 KB each.
+Base URL: `https://jartinator.github.io/on-your-left/api/v1/`. Design goal: a cold agent goes from "never seen this site" to a cited answer in ≤3 fetches of <100 KB each.
 
 ## 1. File layout under `site/api/v1/`
 

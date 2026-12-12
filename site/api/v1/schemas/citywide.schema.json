@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/citywide.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/citywide.schema.json",
   "title": "citywide.json — citywide trend, findings, bikeway mileage",
   "description": "See build_citywide() in pipeline/emit_api.py. protected_share is OPTIONAL — omitted entirely when there's no usable mileage snapshot.",
   "type": "object",

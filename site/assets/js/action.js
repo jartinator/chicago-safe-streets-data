@@ -546,7 +546,7 @@
       "",
       "_Filed from the proposed-projects card on On Your Left! — site/data/proposed_projects.json_",
     ].join("\n");
-    return `https://github.com/jartinator/chicago-safe-streets-data/issues/new` +
+    return `https://github.com/jartinator/on-your-left/issues/new` +
       `?title=${encodeURIComponent(title)}` +
       `&body=${encodeURIComponent(body)}` +
       `&labels=${encodeURIComponent("type/data")}`;

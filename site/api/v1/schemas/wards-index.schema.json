@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/wards-index.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/wards-index.schema.json",
   "title": "wards/index.json — all 50 wards' safety index, ranked",
   "description": "See build_wards_index() in pipeline/emit_api.py — each ward_safety_index record verbatim minus `monthly`, plus detail_url/crashes_url. additionalProperties true on ward entries: this is mostly a passthrough of site/data/ward_safety_index.json, whose field set can grow without being a contract break.",
   "type": "object",

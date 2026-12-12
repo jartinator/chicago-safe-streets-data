@@ -1,8 +1,8 @@
 # "In the news" — news coverage attached to wards, aldermen, and routes — design
 
 **Date:** 2026-07-13
-**Precursors:** docs/research/news-layer/00-concept.md (idea),
-docs/research/news-layer/evidence-feeds.md (feasibility evidence + local probe).
+**Precursors:** https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/00-concept.md (idea),
+https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/evidence-feeds.md (feasibility evidence + local probe).
 
 ## Goal
 
@@ -143,7 +143,7 @@ additions; `test_run_all_order.py` gains the new stage. No new deps.
 ## Validation outcome (persona research, 2026-07-13)
 
 Four interviews with the prior study's Chicago subjects
-(docs/research/news-layer/interviews/, synthesis in `_synthesis-memo.md`):
+(https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/interviews/, synthesis in `_synthesis-memo.md`):
 **4/4 conditional use — ship v1**, with these binding amendments:
 
 - **A. Auditable matches.** Every match carries a `matched_via` string

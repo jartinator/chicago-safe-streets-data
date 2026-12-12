@@ -804,7 +804,7 @@ Green Bay Trail), 42 → 43 nodes.
 Recent public news coverage of Chicago bike/street safety, for the "In the
 news" sections (ward page, action page). Headline + link + date + outlet
 **only** — never article body text or images (licensing evidence:
-docs/research/news-layer/evidence-feeds.md). Weekly pull (`pull_news.py`)
+https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/evidence-feeds.md). Weekly pull (`pull_news.py`)
 from the public RSS feeds allowlisted in `config.NEWS_FEEDS`; relevance
 filtering and entity matching are computed in `aggregate.py`
 (`build_news_items`), design and persona-validation basis in
@@ -866,7 +866,7 @@ proposals (`data/proposed_projects.json`, the `main_routes.json` pattern),
 published with per-project news coverage auto-joined from `news_items.json`.
 Design + persona validation:
 docs/superpowers/specs/2026-07-13-proposed-projects-design.md; evidence:
-docs/research/proposed-routes-news/evidence-proposals.md. No geometry — no
+https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/proposed-routes-news/evidence-proposals.md. No geometry — no
 machine-readable planned-bikeway data exists (verified 2026-07), so projects
 render as cards, never map lines.
 
@@ -922,13 +922,13 @@ render as cards, never map lines.
 was cut before v1.12/v1.13 above landed on `main`; renumbered at merge — no
 functional overlap with either). Additive only (validated proposal B1 —
 `docs/projects/pfb-bna-proposal.md`; six-persona verdict in
-`docs/research/user-needs/validation/pfb-bna/VERDICT.md`).
+`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/validation/pfb-bna/VERDICT.md`).
 
 - **`bna_scores.json` (new) — tier crowdsourced.** PeopleForBikes' Bicycle
   Network Analysis citywide scorecard for Chicago, shaped by
   `pipeline/bna_metrics.py` from the three unauthenticated JSON endpoints
   `pull_bna.py` pulls (endpoint survey:
-  `docs/research/followups/peopleforbikes-bna-evaluation.md`):
+  `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md`):
 
   ```
   { data_tier: "crowdsourced",
@@ -1394,7 +1394,7 @@ additive.
   stations, 600,357 trips, all 50 wards matched. `pull_divvy.py` is wired
   into `run_all.py` as a non-fatal stage (WARNING + exit 0 on any failure,
   matching `pull_bna`/`pull_osm_trails`) and now emits `as_of`. Prerequisite
-  fix (PR #101): Divvy zips carry a binary `__MACOSX/._*.csv` AppleDouble
+  fix (PR jartinator/chicago-safe-streets-data#101): Divvy zips carry a binary `__MACOSX/._*.csv` AppleDouble
   member the CSV selection now skips.
 - **New API endpoint `site/api/v1/divvy.json`** with hand-written schema
   `schemas/divvy.schema.json`: `{ _meta, status, note, exposure }`, where

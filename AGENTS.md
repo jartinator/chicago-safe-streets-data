@@ -4,7 +4,7 @@ Guidance for an AI agent making changes **inside this repository**.
 
 If you are instead **building a product against the published data** and will
 never clone this repo, you want the integration contract, not this file:
-<https://jartinator.github.io/chicago-safe-streets-data/api/v1/index.json>.
+<https://jartinator.github.io/on-your-left/api/v1/index.json>.
 
 Working in Claude Code? `CLAUDE.md` carries the session conventions that are
 not in this file — concurrent-session handling via Marge, and the human-task

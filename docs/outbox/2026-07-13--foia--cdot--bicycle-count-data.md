@@ -98,7 +98,7 @@ Electronic delivery to the email below is preferred.
 Sincerely,
 On Your Left! — an open-source Chicago bike-safety data project
 onyourleftopensource@gmail.com
-https://jartinator.github.io/chicago-safe-streets-data/
+https://jartinator.github.io/on-your-left/
 
 ---
 
@@ -131,6 +131,6 @@ Full citation list: `cdot-counter-crawl.md`.
   metric.
 - [ ] **Prior-request precedent** (optional — sharpens, doesn't gate):
   search the FOIA Request Log – Transportation for "bicycle"/"bike count"/
-  "counter" — queries in `docs/research/followups/local-pull-runbook.md` §3.
+  "counter" — queries in `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/local-pull-runbook.md` §3.
 - [x] **Submission channel**: cdotfoia@cityofchicago.org or the GovQA
   portal (chicago.gov/publicrecords) — see header.

@@ -8,7 +8,7 @@
 # guard fast: it needs only stdlib plus jsonschema, while this job installs
 # geopandas, shapely and pyproj.
 #
-# Was deferred once already — see docs/superpowers/cost-savings-orchestration.md
+# Was deferred once already — see https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/superpowers/cost-savings-orchestration.md
 # (Phase 4 note). This is that standalone PR.
 name: Tests
 
