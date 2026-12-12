@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/crash-slice.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/crash-slice.schema.json",
   "title": "crashes/ward-NN.json — one ward's cyclist crash records, columnar",
   "description": "See build_crash_slice() in pipeline/emit_api.py. rows are arrays of length == columns.length; cell types are validated loosely (mixed string/number/bool/null per column) rather than per-column, per the brief.",
   "type": "object",

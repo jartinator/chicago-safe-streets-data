@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/council-records.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/council-records.schema.json",
   "title": "council/records.json — topic-relevant council matters",
   "description": "See build_council_records_api() in pipeline/emit_api.py — records trimmed to _COUNCIL_RECORD_FIELDS.",
   "type": "object",

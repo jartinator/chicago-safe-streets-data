@@ -16,7 +16,7 @@
 - **Per-segment public flags are OUT OF SCOPE for this plan.** They need a documented correction path (issue template + review) — a follow-up decision, not a task here.
 - **Anti-disinvestment copy rule (P1):** the aggregate finding is worded as an upgrade case ("N miles of bikeways still rate high-stress — here's where upgrades buy the most"), never as infrastructure-isn't-worth-it.
 - **Buffer-match error disclosure (US):** the methodology page states the match technique, the 25 m buffer, and the measured unmatched rate from the QA report.
-- Tier: `crowdsourced`. Source facts: `docs/research/followups/peopleforbikes-bna-evaluation.md` (ways properties: `osm_id`, `functional_class`, `speed_limit`, `ft_seg_stress`/`tf_seg_stress`, `ft_int_stress`/`tf_int_stress`, `ft_bike_infra`/`tf_bike_infra`).
+- Tier: `crowdsourced`. Source facts: `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md` (ways properties: `osm_id`, `functional_class`, `speed_limit`, `ft_seg_stress`/`tf_seg_stress`, `ft_int_stress`/`tf_int_stress`, `ft_bike_infra`/`tf_bike_infra`).
 
 ---
 

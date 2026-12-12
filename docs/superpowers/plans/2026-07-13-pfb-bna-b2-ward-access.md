@@ -17,7 +17,7 @@
 - **Anti-disinvestment copy rule (P1):** a low access score is always framed as an investment case; never render or phrase as "low demand".
 - **Distribution, not just average** (verdict: US): the ward page shows the block-score spread, not a single number.
 - **Plain sentences with neighborhood names** (verdict: RIDER): lead with "Most of [community areas in ward] can't reach a grocery store on low-stress streets", not "Ward 35: 22%".
-- Tier: `crowdsourced` on every badge. Source URL pattern and schema: `docs/research/followups/peopleforbikes-bna-evaluation.md`.
+- Tier: `crowdsourced` on every badge. Source URL pattern and schema: `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md`.
 - `data/snapshots/bna/` follows the CDOT snapshot convention (`pipeline/snapshot_bike_routes.py`).
 
 ---
@@ -85,7 +85,7 @@ def test_pull_skips_when_no_bna_version(tmp_path, monkeypatch, capsys):
 - [ ] **Step 3: Implement.** In `config.py` add (below the B1 `BNA_API_URL` block):
 
 ```python
-# PFB BNA raw result files (see docs/research/followups/peopleforbikes-bna-evaluation.md).
+# PFB BNA raw result files (see https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md).
 # Only the CURRENT analysis version is hosted upstream — older versions 404 — hence
 # the annual snapshot in data/snapshots/bna/ (Task 2). Non-fatal like Mellow/Overpass.
 BNA_FILES_BASE_URL = "https://files.storage.bna.peopleforbikes.org"

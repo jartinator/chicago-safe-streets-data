@@ -55,3 +55,25 @@ body:
       description: Alternatives considered, schema impact, screenshots, etc.
     validations:
       required: false
+  - type: textarea
+    id: files
+    attributes:
+      label: Files likely involved
+      description: Paths, if you know them. Helps a person or an AI agent start in the right place.
+      placeholder: "pipeline/aggregate.py, site/assets/js/ward.js"
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: Done means
+      description: A test that passes, a check that goes green, or what a page should show.
+    validations:
+      required: false
+  - type: input
+    id: rules
+    attributes:
+      label: Data rules that apply
+      description: Any rule in AGENTS.md ("Never", "Ask first", caveats) this touches. "Not sure" is fine.
+    validations:
+      required: false

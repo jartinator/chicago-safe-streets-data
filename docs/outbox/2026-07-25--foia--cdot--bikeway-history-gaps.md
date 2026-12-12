@@ -138,7 +138,7 @@ Thank you again for the July 24 response, and for your time on this.
 Sincerely,
 On Your Left! — an open-source Chicago bike-safety data project
 onyourleftopensource@gmail.com
-https://jartinator.github.io/chicago-safe-streets-data/
+https://jartinator.github.io/on-your-left/
 
 ---
 

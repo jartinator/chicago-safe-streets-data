@@ -1,5 +1,7 @@
 # On Your Left! (OYL)
 
+> Moved here from [`jartinator/chicago-safe-streets-data`](https://github.com/jartinator/chicago-safe-streets-data) in December 2026 with a fresh history. Earlier history, issues and pull requests: [the old repo at `3062d3b`](https://github.com/jartinator/chicago-safe-streets-data/tree/3062d3b6120466c5616074a99f238342af5841a9).
+
 On Your Left! (OYL) — a Chicago bike-safety evidence dashboard. *Chicago bike safety, on the record.*
 
 An independent, open-source, **read-only** dashboard that shows where bike

@@ -43,7 +43,7 @@ alongside the product's existing provenance ethos (badges, caveats, read-only).
 
 ## Where these are operationalized
 
-- `docs/research/followups/agent-research-crawl-foia.md` — the reference-
+- `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/agent-research-crawl-foia.md` — the reference-
   crawl method (principle 2), first executed for CDOT counter data
   (`docs/foia/cdot-counter-crawl.md`).
 - `docs/foia/log.md` — request tracking; add an "allies" note per contact

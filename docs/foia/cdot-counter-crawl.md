@@ -1,7 +1,7 @@
 # CDOT bicycle count data — reference crawl for the next FOIA
 
 *Method: six parallel research agents crawled public sources per
-`docs/research/followups/agent-research-crawl-foia.md` (targeted
+`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/agent-research-crawl-foia.md` (targeted
 reference-finding, no deep PDF reading), July 2026. **Caveat:** direct
 fetches to chicago.gov / data.cityofchicago.org / streetsblog and several
 other domains were proxy-blocked (403) in the research environment, so

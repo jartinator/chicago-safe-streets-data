@@ -33,7 +33,7 @@ Project menu (▾ top-right) → **Settings** → **+ New field**:
    and **Item closed → Status: Done** (covers merged PRs / closed issues).
 2. Settings → **Manage access / Add repository** isn't needed for a user project,
    but to auto-pull issues: Workflows → **Auto-add to project** → filter
-   `repo:jartinator/chicago-safe-streets-data is:issue is:open`.
+   `repo:jartinator/on-your-left is:issue is:open`.
 3. Optionally add a second **view**: *Table*, grouped by **Initiative**, for a
    roadmap-style read.
 

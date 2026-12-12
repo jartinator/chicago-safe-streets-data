@@ -1,7 +1,7 @@
 /* Methods page: how every derived number is computed, in recitable form.
  * Research finding behind this page: users won't cite a number they can't
  * defend out loud against a hostile question — the methodology must be one
- * click from every derived stat (docs/research/user-needs/REPORT-ux-proposal.md, P5). */
+ * click from every derived stat (https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/user-needs/REPORT-ux-proposal.md, P5). */
 (function () {
   // Exported for tests: every section needs a unique id, a title, and body HTML.
   const SECTIONS = [
@@ -106,7 +106,7 @@
           pulls weeks apart can differ.</li>
         </ul>
         <p>If a number still doesn't reconcile after checking these, please
-        <a href="https://github.com/jartinator/chicago-safe-streets-data/issues/new" target="_blank" rel="noopener">open an issue</a> —
+        <a href="https://github.com/jartinator/on-your-left/issues/new" target="_blank" rel="noopener">open an issue</a> —
         an unexplained mismatch is a bug.</p>`,
     },
     {

@@ -56,7 +56,7 @@ require a URL to appear in search results before they'll fetch it. See #33.
 The post-mortem's own diagnostic — run it against any page:
 
 ```
-curl -s https://jartinator.github.io/chicago-safe-streets-data/index.html | grep -i "llms.txt"
+curl -s https://jartinator.github.io/on-your-left/index.html | grep -i "llms.txt"
 ```
 
 Before this work it returned nothing (body is JS-injected, head lacked the

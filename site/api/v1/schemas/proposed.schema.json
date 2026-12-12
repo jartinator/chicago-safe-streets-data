@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/proposed.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/proposed.schema.json",
   "title": "proposed.json — proposed/in-progress bikeway projects",
   "description": "See build_proposed_api() in pipeline/emit_api.py. official_links/citations pass through verbatim from data/proposed_projects.json — kept loose since their shape is editorial, not enumerated here.",
   "type": "object",

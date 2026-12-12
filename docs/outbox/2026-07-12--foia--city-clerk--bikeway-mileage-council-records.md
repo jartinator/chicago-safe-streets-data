@@ -48,7 +48,7 @@ so I can narrow it. Electronic delivery is preferred.
 Sincerely,
 On Your Left! — an open-source Chicago bike-safety data project
 onyourleftopensource@gmail.com
-https://jartinator.github.io/chicago-safe-streets-data/
+https://jartinator.github.io/on-your-left/
 
 ---
 

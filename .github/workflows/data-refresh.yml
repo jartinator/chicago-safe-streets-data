@@ -41,7 +41,7 @@ jobs:
 
       - name: Run the live pipeline
         # bash -eo pipefail (via shell: bash) ensures a failed pipeline can't be masked
-        # by tee; without it, the exit code of the pipeline is swallowed. (issue #56)
+        # by tee; without it, the exit code of the pipeline is swallowed. (issue jartinator/chicago-safe-streets-data#56)
         working-directory: pipeline
         shell: bash
         run: python run_all.py 2>&1 | tee ../refresh-log.txt

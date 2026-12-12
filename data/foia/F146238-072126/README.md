@@ -44,11 +44,11 @@ dropped or reduced to an individual/business flag.
 **Both open questions were settled 2026-07-29.**
 
 1. **DOF will be told.** A courtesy notice is drafted and ready to send at
-   [`docs/outbox/2026-07-29--foia--dof--individual-names-over-release-notice.md`](../../../docs/outbox/2026-07-29--foia--dof--individual-names-over-release-notice.md).
+   [`https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/outbox/2026-07-29--foia--dof--individual-names-over-release-notice.md`](https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/outbox/2026-07-29--foia--dof--individual-names-over-release-notice.md).
    It reports the fact, states that the project is not publishing the names, and asks for
    nothing.
 2. **A redacted derivative exists.** `pipeline/foia_smart_streets.py` reads the workbook
-   and writes [`data/smart_streets_violations.csv`](../../smart_streets_violations.csv) —
+   and writes `data/smart_streets_violations.csv` (kept off the public repo since the 2026-12 move; see DECISIONS.md) —
    112,318 rows, no individual names. **That CSV is the only form anything downstream may
    read.** The original stays local and whole, as the provenance record: it is what proves
    what DOF actually sent, and re-requesting it would restart the clock.

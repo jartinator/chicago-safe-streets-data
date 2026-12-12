@@ -141,7 +141,7 @@ letter argued should not be done. **Nothing derived from this file ships until t
 columns are dropped or collapsed to an individual/business flag.**
 
 **Both resolved 2026-07-29.** A courtesy notice to April Lundberg is drafted and ready
-at `docs/outbox/2026-07-29--foia--dof--individual-names-over-release-notice.md` — it
+at `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/outbox/2026-07-29--foia--dof--individual-names-over-release-notice.md` — it
 reports the fact, says the project is not publishing the names, and asks for nothing.
 And `pipeline/foia_smart_streets.py` now writes `data/smart_streets_violations.csv`:
 112,318 rows, business names kept (27,549), every individual (82,880) and every
@@ -194,7 +194,7 @@ Going forward:
 - The three staged letters in `docs/outbox/` were re-headed to the project
   identity on 2026-07-23 — signature "On Your Left!" + the project address.
 - Any public template OYL publishes for third parties (the agentic-layer
-  "FOIA seed-bank," see `docs/research/agentic-layer/REPORT-agentic-functions.md`)
+  "FOIA seed-bank," see `https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/agentic-layer/REPORT-agentic-functions.md`)
   defaults to "on behalf of the On Your Left! open-data project" with the
   sender's own delivery details, personal names de-emphasized.
 

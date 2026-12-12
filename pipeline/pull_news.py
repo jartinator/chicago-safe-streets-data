@@ -6,7 +6,7 @@ small allowlist of public RSS feeds (config.NEWS_FEEDS — Streetsblog Chicago,
 Block Club Chicago's transportation category, a Google News search) and stores
 each item **verbatim**: headline, canonical link, outlet, publish date, and
 the publisher's own category tags. Never body text, never images — see
-docs/research/news-layer/evidence-feeds.md for the licensing evidence.
+https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/evidence-feeds.md for the licensing evidence.
 
 No analysis happens here (agenda-items precedent): relevance filtering and
 ward/alderman/route matching live in aggregate.py. Same non-fatal posture as
@@ -57,7 +57,7 @@ def fetch_feed(url):
 
 
 # Headers for the decode-params fetch below — looks like an ordinary reader:
-# browser-like Accept headers, same honest bot User-Agent (issue #42).
+# browser-like Accept headers, same honest bot User-Agent (issue jartinator/chicago-safe-streets-data#42).
 _RESOLVE_HEADERS = {
     "User-Agent": NEWS_USER_AGENT,
     "Accept": ("text/html,application/xhtml+xml,application/xml;q=0.9,"
@@ -71,7 +71,7 @@ _GNEWS_TS_RE = re.compile(r'data-n-a-ts="([^"]+)"')
 
 # The batchexecute RPC id ("Fbv4je") and the literal garturlreq payload shape
 # are undocumented, reverse-engineered from Google News' own front-end
-# (issue #42) — preserved byte-for-byte except the interpolated id/ts/sig.
+# (issue jartinator/chicago-safe-streets-data#42) — preserved byte-for-byte except the interpolated id/ts/sig.
 _GNEWS_RPC_ID = "Fbv4je"
 _GNEWS_GARTURLREQ_TMPL = (
     '["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,'
@@ -88,7 +88,7 @@ def _google_host(url):
 def _gnews_article_id(url):
     """The opaque article id (query string stripped) from a
     news.google.com/rss/articles/<id> URL, or None if the url isn't that
-    shape — nothing to decode (issue #42)."""
+    shape — nothing to decode (issue jartinator/chicago-safe-streets-data#42)."""
     match = _GNEWS_ARTICLE_ID_RE.search(url)
     return match.group(1) if match else None
 
@@ -110,7 +110,7 @@ def _gnews_decode_params(article_id, get_fn):
 def _gnews_batchexecute(article_id, ts, sig, post_fn):
     """The real publisher URL from the batchexecute RPC, or None if the
     response doesn't parse the way we expect. The response format is
-    undocumented and may change without notice (issue #42) — every parsing
+    undocumented and may change without notice (issue jartinator/chicago-safe-streets-data#42) — every parsing
     step below is defensive and returns None rather than raising. Raises
     requests.RequestException on a network failure so the caller's
     retry/backoff can catch it."""
@@ -164,7 +164,7 @@ def _retry_network(fn, sleep_fn):
 def resolve_redirect(url, get_fn=requests.get, post_fn=requests.post,
                       sleep_fn=time.sleep):
     """Publisher URL behind a Google News redirect, decoded via the
-    batchexecute RPC Google's own front-end uses (issue #42 — following the
+    batchexecute RPC Google's own front-end uses (issue jartinator/chicago-safe-streets-data#42 — following the
     redirect gets a JS interstitial from datacenter IPs), or the original URL
     on any failure — a working redirect link beats none."""
     article_id = _gnews_article_id(url)
@@ -285,7 +285,7 @@ def build_feeds(feed_configs, fetch_fn=fetch_feed, resolve_fn=resolve_redirect):
                 if not _google_host(item["url"]):
                     resolved += 1
     if attempted:
-        # Keeps a resolution regression (issue #42: 54/57 items stuck on
+        # Keeps a resolution regression (issue jartinator/chicago-safe-streets-data#42: 54/57 items stuck on
         # redirect URLs) visible in every run's log.
         print(f"  {resolved}/{attempted} google links resolved")
     return dedup_items(feeds)
@@ -296,7 +296,7 @@ def project_query_feed(path=PROPOSED_PROJECTS_PATH):
     roster's curated phrases, or None when the roster is absent, unreadable,
     or empty (non-fatal — the base feeds still run). Several real projects'
     current coverage lives on outlets outside the base allowlist (evidence:
-    docs/research/proposed-routes-news/evidence-proposals.md), so the query
+    https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/proposed-routes-news/evidence-proposals.md), so the query
     follows the roster instead of hard-coding more outlets."""
     try:
         roster = json.loads(path.read_text(encoding="utf-8"))

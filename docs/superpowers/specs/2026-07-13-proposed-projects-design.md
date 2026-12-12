@@ -1,10 +1,10 @@
 # Proposed & in-progress routes — curated roster + news coverage — design
 
 **Date:** 2026-07-13
-**Precursors:** docs/research/proposed-routes-news/00-concept.md (idea),
-docs/research/proposed-routes-news/evidence-proposals.md (feasibility),
+**Precursors:** https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/proposed-routes-news/00-concept.md (idea),
+https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/proposed-routes-news/evidence-proposals.md (feasibility),
 round-1 news layer (docs/superpowers/specs/2026-07-13-news-coverage-design.md,
-PR #37) whose pull/matching machinery this extends.
+PR jartinator/chicago-safe-streets-data#37) whose pull/matching machinery this extends.
 
 ## Goal
 
@@ -120,7 +120,7 @@ UI — model tests for the new card data and ward filter.
 ## Validation outcome (persona research, 2026-07-13)
 
 Four interviews with the same subjects
-(docs/research/proposed-routes-news/interviews/, synthesis in
+(https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/proposed-routes-news/interviews/, synthesis in
 `_synthesis-memo.md`): **4/4 conditional use — ship v1**, with binding
 amendments:
 

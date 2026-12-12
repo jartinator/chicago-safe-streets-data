@@ -58,7 +58,7 @@ accounts, no side effects — so there is nothing to gate on permission.
 
 ## The three fetches that answer most questions
 
-Base: `https://jartinator.github.io/chicago-safe-streets-data/api/v1/`
+Base: `https://jartinator.github.io/on-your-left/api/v1/`
 
 | Question is about | Fetch | Then |
 |---|---|---|
@@ -206,6 +206,6 @@ Saying so saves everyone a fruitless search:
 - `reference/reading-caveats.md` — the co-location contract and the tag vocabulary.
 
 Attribution: On Your Left! — Chicago bike safety, on the record.
-<https://github.com/jartinator/chicago-safe-streets-data>
+<https://github.com/jartinator/on-your-left>
 Data: City of Chicago Data Portal Terms of Use. Independent volunteer project;
 not endorsed by the City or by any alderman.

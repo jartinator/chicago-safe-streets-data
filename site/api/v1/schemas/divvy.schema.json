@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/divvy.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/divvy.schema.json",
   "title": "divvy.json — per-ward Divvy trip-volume proxy",
   "description": "See build_divvy_api() in pipeline/emit_api.py. Trip counts are a station-placement-biased proxy for cycling volume, published as context beside crash counts — never a denominator for a risk rate. `exposure` is absent when status is no_data_yet.",
   "type": "object",

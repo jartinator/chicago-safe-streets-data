@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/ward.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/ward.schema.json",
   "title": "wards/ward-NN.json — one ward's full detail",
   "description": "See build_ward_file() in pipeline/emit_api.py. alderman and alderman_note are nullable/optional (no roster entry for the ward); menu_spending/sr311 are either the real per-ward shape or the {available: false, ...} honest-gap shape — both validated loosely (require data_tier, allow extra fields) rather than with oneOf, per the brief's judgment call.",
   "type": "object",

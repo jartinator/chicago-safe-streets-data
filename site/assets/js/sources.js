@@ -112,7 +112,7 @@
       description: "Camera-enforced bike lane, bus lane, and bus stop violations from the city's downtown Smart Streets pilot (warnings from Nov 2024, tickets from Dec 2024), including commercial-fleet registrant names — enforcement-grade obstruction data, unlike self-reported 311 signals. No public dataset exists (verified July 2026; the Chicago Tribune obtained its July 2026 delivery-company fine figures via a records request), so this layer is empty until the city answers our FOIA request to the Department of Finance for the violation-level records.",
       limitations: "Not yet integrated — a FOIA request is prepared and awaiting response; nothing renders anywhere until real records arrive. When they do: downtown pilot zone only (Roosevelt–North Ave–Ashland–Lake Michigan), so coverage is geographically sparse by design; private individuals' registrant names are expected to be redacted (commercial fleets are not); locations will need geocoding before any map use.",
       links: [
-        { text: "Our FOIA request (repo)", url: "https://github.com/jartinator/chicago-safe-streets-data/blob/main/docs/outbox/2026-07-21--foia--dof--smart-streets-enforcement-data.md" },
+        { text: "Our FOIA request (repo)", url: "https://github.com/jartinator/on-your-left/blob/main/docs/outbox/2026-07-21--foia--dof--smart-streets-enforcement-data.md" },
         { text: "City Smart Streets page", url: "https://www.chicago.gov/city/en/depts/fin/provdrs/parking_and_redlightcitationadministration/svcs/smart-streets.html" }
       ],
       metaId: null
@@ -196,7 +196,7 @@
       description: "The marquee corridors (owner-signed roster of street lines and trail lines) drawn heavy on both map screens. A \"line\" is a named corridor end-to-end (Halsted: 79th ⇄ Waveland). The network map is a deliberate schematic: it straightens each line into one continuous spine and draws quality as structural ink along it — off-street / protected / paint / nothing (a hollow stretch marks where no bikeway is built) — while the transportation map colors each member segment directly by its own grade in true geometry, so quality reads segment-by-segment. The line list is hand-picked in a checked-in roster (data/main_routes.json); each pipeline run auto-fills every line with the real CDOT/OSM segments that match it, so grades and mileage stay live.",
       limitations: "the roster is editorial: we chose which corridors count as main routes; segment grades and mileage are computed from source data each run. Gaps in a corridor stay holes in the line — geometry is never fabricated. Street lines are derived from CDOT data; trail lines are crowdsourced OSM data; the two never blend.",
       links: [
-        { text: "Roster config (data/main_routes.json)", url: "https://github.com/jartinator/chicago-safe-streets-data/blob/main/data/main_routes.json" }
+        { text: "Roster config (data/main_routes.json)", url: "https://github.com/jartinator/on-your-left/blob/main/data/main_routes.json" }
       ],
       metaId: "main_routes"
     },
@@ -210,7 +210,7 @@
       description: "Derived interchange nodes computed from geometric intersections between main-route lines (merged within 150 m, only where 2+ lines meet) plus hand-picked orientation points (data/orientation_points.json) for wayfinding on the network map.",
       limitations: "Interchanges only appear where two or more main-route lines actually cross in main_routes.geojson's geometry — a real-world crossing that isn't on the roster produces no node. Orientation points are a hand-picked list, not derived from any line's geometry, so their coverage is only as complete as that list.",
       links: [
-        { text: "Orientation points config (data/orientation_points.json)", url: "https://github.com/jartinator/chicago-safe-streets-data/blob/main/data/orientation_points.json" }
+        { text: "Orientation points config (data/orientation_points.json)", url: "https://github.com/jartinator/on-your-left/blob/main/data/orientation_points.json" }
       ],
       metaId: "network_nodes"
     },
@@ -351,7 +351,7 @@
       limitations: "Statuses are volunteer judgments, not city statements — they can lag reality between reviews (the last-reviewed date is always shown, and the official project page is authoritative). No map geometry is drawn: CDOT publishes planned bikeways only as a spreadsheet plus static maps, and CMAP's regional inventory is 2012-era plan archaeology (verified 2026-07), so honest line geometry does not exist to draw. An empty coverage list measures press attention, not project activity. Roster picks are editorial; propose additions or corrections via a GitHub issue.",
       links: [
         { text: "CDOT: planned bike projects", url: "https://www.chicago.gov/city/en/depts/cdot/supp_info/bike-program/planned-bike-projects.html" },
-        { text: "Suggest a roster change (GitHub)", url: "https://github.com/jartinator/chicago-safe-streets-data/issues" }
+        { text: "Suggest a roster change (GitHub)", url: "https://github.com/jartinator/on-your-left/issues" }
       ],
       metaId: "proposed_projects"
     }

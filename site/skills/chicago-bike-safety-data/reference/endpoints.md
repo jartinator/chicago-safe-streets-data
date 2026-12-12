@@ -1,6 +1,6 @@
 # Endpoints
 
-Base: `https://jartinator.github.io/chicago-safe-streets-data/api/v1/`
+Base: `https://jartinator.github.io/on-your-left/api/v1/`
 
 All static JSON. No key, no rate limit, no query parameters. Every file opens
 with a `_meta` envelope carrying provenance, tier, license, attribution, the

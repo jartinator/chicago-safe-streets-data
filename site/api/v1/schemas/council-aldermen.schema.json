@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/council-aldermen.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/council-aldermen.schema.json",
   "title": "council/aldermen.json — current roster with safety-sponsorship record",
   "description": "See build_aldermen_api() in pipeline/emit_api.py. safety_record per alderman is nullable (no exact (ward, name) match — see DECISIONS.md #8).",
   "type": "object",

@@ -13,3 +13,11 @@ data/snapshots_fixtures/
 # The manifest hashes it; the folder README explains it; the file stays local
 # until a redacted derivative exists. See data/foia/F146238-072126/README.md.
 data/foia/F146238-072126/records/FOIA_Meyer_A52294_20260721.xlsx
+
+# Added at the move to jartinator/on-your-left (2026-12).
+.superpowers/
+.pytest_cache/
+.claude/settings.local.json
+.claude/worktrees/
+# Per-ticket Smart Streets rows: kept off the public repo. See DECISIONS.md.
+data/smart_streets_violations.csv

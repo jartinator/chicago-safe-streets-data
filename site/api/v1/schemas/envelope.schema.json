@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://jartinator.github.io/chicago-safe-streets-data/api/v1/schemas/envelope.schema.json",
+  "$id": "https://jartinator.github.io/on-your-left/api/v1/schemas/envelope.schema.json",
   "title": "Agent API _meta envelope",
   "description": "The shared `_meta` object every site/api/v1 file opens with. See _envelope() in pipeline/emit_api.py. $ref'd by every other schema for its `_meta` property — fields are not duplicated inline elsewhere.",
   "type": "object",

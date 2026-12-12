@@ -2,7 +2,7 @@
 
     python check_provenance.py
 
-PR #3 once regenerated site/data with `make_fixtures.py` and committed the
+PR jartinator/chicago-safe-streets-data#3 once regenerated site/data with `make_fixtures.py` and committed the
 result, silently replacing the real Socrata pull with placeholder data. This
 check exists so that can't reach `main` again: `make_fixtures.py` stamps
 raw/PROVENANCE = "fixtures", which aggregate.py records as meta.json's

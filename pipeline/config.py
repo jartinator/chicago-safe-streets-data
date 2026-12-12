@@ -33,7 +33,7 @@ MELLOW_API_URL = "https://mellowbikemap.com/api/routes/"
 OVERPASS_API_URL = "https://overpass-api.de/api/interpreter"
 # overpass-api.de's usage policy requires clients to identify themselves; it
 # rejects the default python-requests User-Agent with HTTP 406 Not Acceptable.
-OSM_USER_AGENT = "chicago-safe-streets-data/1.0 (+https://github.com/jartinator/chicago-safe-streets-data)"
+OSM_USER_AGENT = "on-your-left/1.0 (+https://github.com/jartinator/on-your-left)"
 # (south, west, north, east) — Chicago plus the North Branch Trail's reach north
 # into the forest preserves. Trails are shown full-length, not clipped at the city line.
 OSM_TRAILS_BBOX = (41.60, -87.95, 42.20, -87.50)
@@ -128,7 +128,7 @@ ELMS_COMMITTEES_OF_INTEREST = [
 # PeopleForBikes BNA / City Ratings (bna.peopleforbikes.org) — third-party annual
 # bike-network score computed from OpenStreetMap (crowdsourced tier). Unauthenticated
 # JSON API, verified 2026-07-13; access notes and full endpoint survey in
-# docs/research/followups/peopleforbikes-bna-evaluation.md. Only the citywide
+# https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/followups/peopleforbikes-bna-evaluation.md. Only the citywide
 # scorecard (B1) ships from these endpoints; the block/ways file store is the
 # gated B2/B3 work (docs/superpowers/plans/2026-07-13-pfb-bna-b2-*.md, -b3-*.md).
 # Non-fatal like Mellow — the host may be egress-blocked in pipeline environments,
@@ -157,12 +157,12 @@ SAFETY_TOPIC_KEYWORDS = [
 
 # News coverage feeds (pull_news.py) — public RSS only, headline+link+date+
 # outlet, never body text. Feasibility evidence and outlet-by-outlet verdicts:
-# docs/research/news-layer/evidence-feeds.md. Both outlets' robots.txt
+# https://github.com/jartinator/chicago-safe-streets-data/blob/3062d3b6120466c5616074a99f238342af5841a9/docs/research/news-layer/evidence-feeds.md. Both outlets' robots.txt
 # disallow AI-branded crawlers by name, so the pull identifies itself with its
 # own honest User-Agent (same pattern as OSM_USER_AGENT above) and treats any
 # 403/429 as the outlet opting out — skip, never work around.
 NEWS_USER_AGENT = ("OnYourLeftNewsBot/1.0 (open-source Chicago bike-safety "
-                   "dashboard; +https://github.com/jartinator/chicago-safe-streets-data)")
+                   "dashboard; +https://github.com/jartinator/on-your-left)")
 NEWS_FEEDS = [
     # source=None means "take the outlet name from the feed item itself"
     # (Google News carries a per-item <source> element).
@@ -188,7 +188,7 @@ NEWS_WINDOW_DAYS = 90
 NEWS_MAX_ITEMS = 60
 NEWS_FEED_MAX_BYTES = 5 * 1024 * 1024
 
-# Google News link resolution (issue #42): following the redirect gets a JS
+# Google News link resolution (issue jartinator/chicago-safe-streets-data#42): following the redirect gets a JS
 # interstitial from datacenter IPs, so resolution instead replays the
 # documented "batchexecute" decode Google's own front-end uses (scrape a
 # signature+timestamp off the article stub page, then POST them to the
@@ -402,8 +402,8 @@ DIVVY_S3_BASE_URL = "https://divvy-tripdata.s3.amazonaws.com/"
 # pull_divvy.py lists it to find the most recent monthly file rather than
 # hard-coding a filename that goes stale every month.
 DIVVY_S3_LIST_URL = "https://divvy-tripdata.s3.amazonaws.com/?list-type=2"
-DIVVY_USER_AGENT = ("chicago-safe-streets-data/1.0 (+https://github.com/"
-                     "jartinator/chicago-safe-streets-data)")
+DIVVY_USER_AGENT = ("on-your-left/1.0 (+https://github.com/"
+                     "jartinator/on-your-left)")
 # Station-level aggregation output (not yet built/published this PR) — a
 # per-ward trip-density proxy for cycling VOLUME, never a per-rider risk
 # rate (crashes / trips is explicitly forbidden — see pull_divvy.py).
@@ -426,7 +426,7 @@ SITE_API_DIR = REPO_ROOT / "site" / "api" / "v1"
 # not part of the api/v1 namespace tree — they're written under SITE_DIR
 # (above), never SITE_API_DIR, so _prune_stale (which only scans
 # SITE_API_DIR) never touches them.
-SITE_BASE_URL = "https://jartinator.github.io/chicago-safe-streets-data"
+SITE_BASE_URL = "https://jartinator.github.io/on-your-left"
 
 # The one agent skill this repo publishes to the open internet.
 # EXACTLY ONE directory under .claude/skills/ is published, and it is named

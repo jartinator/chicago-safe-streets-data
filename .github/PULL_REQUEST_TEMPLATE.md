@@ -13,6 +13,7 @@ Closes #
 
 ## Checklist
 
+- [ ] AI tool used, if any (name it): ____ — I reviewed its output and ran both test suites
 - [ ] Data tiers are labeled honestly (`measured` / `proxy` / `mock`) and stay visible in the UI
 - [ ] Schemas in `SCHEMA.md` updated if any published file changed
 - [ ] `pipeline/config.py` used for new knobs (no hardcoded ids/paths in modules)

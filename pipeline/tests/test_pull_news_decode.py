@@ -1,4 +1,4 @@
-"""resolve_redirect's batchexecute decode (issue #42) — network mocked via
+"""resolve_redirect's batchexecute decode (issue jartinator/chicago-safe-streets-data#42) — network mocked via
 injected get_fn/post_fn, same convention as test_pull_news.py. Following the
 Google News redirect gets a JS interstitial from datacenter IPs, so decoding
 replays the batchexecute RPC Google's own front-end uses instead."""
