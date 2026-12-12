@@ -1,5 +1,18 @@
 # CLAUDE.md
 
+@AGENTS.md
+
+The line above loads `AGENTS.md`, the rules for every contributor and every AI
+tool. Claude Code reads `CLAUDE.md` instead of `AGENTS.md` when both exist, so
+this import is how its sessions get the data rules and the caveat contract.
+
+---
+
+# Maintainer only
+
+The sections below are for the maintainer's own machine and Claude sessions.
+Outside contributors can skip them.
+
 ## Concurrent sessions — Marge watches this
 
 This repo is frequently open in **several Claude chats at once**. Session
