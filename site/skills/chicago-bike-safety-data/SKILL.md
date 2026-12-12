@@ -7,8 +7,8 @@ caveat_contract: v1
 # Chicago bike safety data — On Your Left!
 
 Police-reported cyclist crash data, bikeway network quality, and City Council
-accountability for Chicago. Public, free, no key, no rate limit. Rebuilt weekly
-from the Chicago Data Portal.
+accountability for Chicago. Public, free, no key, no rate limit. Built from the
+Chicago Data Portal; check `_meta.generated_at` for the data date.
 
 Everything is static JSON. You fetch a URL and read it. There is no server, no
 search endpoint, and no query language.
@@ -192,7 +192,7 @@ Saying so saves everyone a fruitless search:
 - No ridership or cyclist-volume counts, so no per-rider rates, ever.
 - No pedestrian or motor-vehicle crash data. Cyclists only.
 - No address lookup or geocoding. Wards are by number.
-- No real-time anything. Weekly rebuild.
+- No real-time anything. Check `_meta.generated_at` for the data date.
 - No machine-readable methodology — it is an HTML page at `_meta.methodology`.
 - Crash data is citywide-reliable only from September 2017 onward.
 - Dooring is structurally undercounted; every dooring figure is a floor.

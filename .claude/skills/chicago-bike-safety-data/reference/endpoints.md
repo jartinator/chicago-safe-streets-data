@@ -140,8 +140,8 @@ Note on `recorded_no_votes`: most council street-safety actions pass by voice
 vote with no individual vote recorded, so this is near zero for nearly everyone
 **by design, not by omission.** Do not read a zero as approval.
 
-Answers: "Has council held hearings on bike safety?" · "Which alderman sponsors
-the most bike-safety legislation?" · "Is there a hearing coming up?"
+Answers: "Has council held hearings on bike safety?" · "Is there a hearing
+coming up?"
 
 ---
 

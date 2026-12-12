@@ -142,17 +142,6 @@
   function sectionLabel(text, note) {
     return `<div class="op-section-label" style="margin-top:.75rem;padding-top:.4rem;border-top:1px solid currentColor;font-weight:bold;">${B.esc(text)}${note ? ` <span class="muted" style="font-weight:normal;">${note}</span>` : ""}</div>`;
   }
-  // Committee-vs-floor caveat (P3): council_records.json carries only
-  // sponsorship + workflow status (Introduced/Passed/Adopted/Failed to
-  // Pass/Substituted/Placed on File) — never a recorded floor vote, and
-  // never a committee-vs-floor split. Most measures pass by voice vote.
-  // State this plainly wherever legislative/sponsorship data shows up —
-  // silence here reads as false certainty, not honest absence.
-  const COMMITTEE_VS_FLOOR_BRIEF =
-    `<span class="muted">Record shows sponsorship &amp; final status only — committee action vs. floor vote is not distinguished in the source, and most measures pass by voice vote (no recorded roll call).</span>`;
-  const COMMITTEE_VS_FLOOR_PLAIN =
-    `The city's public record shows who sponsored a proposal and whether it eventually passed — it doesn't separately record what happened in committee versus a final floor vote. Most things pass on a voice vote, with no one's name attached to a "yes" or "no."`;
-
   function briefBody(o) {
     const r = o.windows && o.windows.recent, p = o.windows && o.windows.prior;
     let html = "";
@@ -197,12 +186,10 @@
       html += kv("Next committee hearing",
         `${B.esc(fmtDate(o.nextMeeting.date))} — ${B.esc(String(o.nextMeeting.committee).replace(/^Committee on /, ""))}` +
         (o.nextMeeting.comment ? `<div class="fine-print">${B.esc(o.nextMeeting.comment)}</div>` : "") +
-        highlights +
-        `<div class="fine-print">${COMMITTEE_VS_FLOOR_BRIEF}</div>`, "real");
+        highlights, "real");
     } else {
       html += kv("Next committee hearing",
-        `<span class="muted">nothing scheduled — <a href="https://chicityclerkelms.chicago.gov/Meetings" target="_blank" rel="noopener">official calendar</a></span>` +
-        `<div class="fine-print">${COMMITTEE_VS_FLOOR_BRIEF}</div>`, "real");
+        `<span class="muted">nothing scheduled — <a href="https://chicityclerkelms.chicago.gov/Meetings" target="_blank" rel="noopener">official calendar</a></span>`, "real");
     }
     // "In the news" (brief register only — the print one-pager's audience).
     // Outlet always named (coverage ≠ endorsement); explicit empty state so
@@ -316,7 +303,6 @@
       html += `<p class="op-plain muted">City Council's next street-safety meeting:
         ${B.esc(fmtDate(o.nextMeeting.date))} (${B.esc(String(o.nextMeeting.committee).replace(/^Committee on /, ""))}).${wardNote}
         Anyone can send a written comment.</p>`;
-      html += `<p class="op-plain muted">${COMMITTEE_VS_FLOOR_PLAIN}</p>`;
     }
     return html;
   }
@@ -355,8 +341,6 @@
           exposure measure) ·
           menu-money is an unverified <a href="https://www.wardwisechicago.org" target="_blank" rel="noopener">Ward Wise</a>
           extract (Chi Hack Night volunteer project), cross-check before citing ·
-          sponsorships ≠ votes — the record shows sponsorship &amp; final status only, not committee vs. floor action,
-          and most measures pass by voice vote (no recorded roll call) ·
           methodology &amp; caveats: the Methods page on this site
         </footer>
       </article>`;
