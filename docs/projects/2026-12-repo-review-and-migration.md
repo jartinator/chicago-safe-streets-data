@@ -17,7 +17,7 @@ Claude builds the new repo's files on a branch (step B1 in §5). Your first step
 - [2026-12-12] [DECIDED] Jared accepted all five defaults below ("defaults OK", in chat).
 - [2026-12-12] [DECIDED] No custom domain. Stay on GitHub's free address and move before the outreach, not after the election ("Free, move early", in chat). Rows 2 and 3 show the change.
 - [2026-12-12] [REJECTED] Buying a custom domain before the outreach. Not needed if the move happens first.
-- [2026-12-12] [DECIDED] Refinement of decision 5 while building B1: design specs and plans in `docs/superpowers/` stay public (code comments cite them), and FOIA letters already filed stay public (the site links to one). Unsent drafts, research and screenshots go private.
+- [2026-12-12] [OPEN] Proposed refinement of decision 5 while building B1 (Jared to confirm when reviewing B1): design specs and plans in `docs/superpowers/` stay public (code comments cite them), and FOIA letters already filed stay public (the site links to one). Unsent drafts, research and screenshots go private.
 
 | # | Decision | Decided | Why |
 |---|---|---|---|
