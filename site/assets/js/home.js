@@ -52,15 +52,14 @@
     },
     {
       title: "Hold your ward accountable",
-      body: "A per-ward record: crash trend, safety scorecard, your alderperson's sponsorship " +
-        "and voting history on street-safety measures, menu-fund spending, and what's coming up " +
-        "at City Hall.",
+      body: "A per-ward record: crash trend, safety scorecard, menu-fund spending, and what's " +
+        "coming up at City Hall.",
       href: "action.html",
       cta: "Find your ward",
     },
     {
       title: "Trust every number",
-      body: "Rebuilt weekly from the Chicago Data Portal and other public sources. Every figure " +
+      body: "Built from the Chicago Data Portal and other public sources. Every figure " +
         "is labeled real, proxy, derived, mock, or crowdsourced — and every methodology is written down.",
       href: "methodology.html",
       cta: "How the numbers work",
@@ -116,7 +115,7 @@
       `<h1>Chicago bike safety, on the record.</h1>` +
       `<p class="home-lead">On Your Left! turns Chicago's public crash, infrastructure, and ` +
       `City Council data into a ward-by-ward record of how safe the city's streets really are ` +
-      `for people on bikes — rebuilt every week, with every number labeled by where it came from.</p>` +
+      `for people on bikes, with every number labeled by where it came from.</p>` +
       `<div class="home-cta-row">` +
       `<a class="btn primary" href="map.html">Explore the map →</a>` +
       `<a class="btn" href="action.html">Find your ward's record</a>` +
@@ -127,7 +126,7 @@
       `</section>`;
   }
 
-  function statStripHTML(stats) {
+  function statStripHTML(stats, asOf) {
     if (!stats.length) {
       return `<section class="home-stats"><p class="muted">Headline numbers are on the ` +
         `<a href="findings.html">findings page</a>.</p></section>`;
@@ -146,7 +145,7 @@
         `</div>`;
     }).join("");
     return `<section class="home-stats" aria-label="Headline data">${tiles}</section>` +
-      `<p class="home-stats-foot muted">Live from the weekly data build · tap any label to see ` +
+      `<p class="home-stats-foot muted">${asOf ? `Data through ${B.esc(asOf)} · ` : ""}tap any label to see ` +
       `what its data-quality tag means · <a href="findings.html">all findings and caveats →</a></p>`;
   }
 
@@ -235,7 +234,7 @@
       `<a href="sources.html">Sources</a> pages, and every number on this site already ` +
       `shows its own data-quality tag.</p>` +
       `<p class="home-agent-foot">Building something? Point code at the open JSON ` +
-      `API — no key, no sign-up, rebuilt weekly. Start at the ` +
+      `API — no key, no sign-up. Start at the ` +
       `<a href="contributing.html">Downloads &amp; Docs page</a>, where every ` +
       `response carries its own provenance, data tier, and license.</p>` +
       `</section>`;
@@ -282,7 +281,7 @@
     try {
       const citywide = await B.loadJSON("api/v1/citywide.json");
       const stats = pickHeadlineStats(citywide, HEADLINE_STATS.map((h) => h.id));
-      statsSlot.innerHTML = statStripHTML(stats);
+      statsSlot.innerHTML = statStripHTML(stats, String((citywide._meta || {}).generated_at || "").slice(0, 10));
     } catch (err) {
       // Never leave a broken/loading strip — fall back to the findings link.
       statsSlot.innerHTML = statStripHTML([]);

@@ -113,7 +113,7 @@
       id: "freshness",
       title: "Freshness, exports, and screenshots",
       html:
-        `<p>Data refreshes weekly via a human-reviewed pipeline run; every page footer shows the
+        `<p>Data refreshes when a maintainer reviews and merges a pipeline run; every page footer shows the
         last refresh date, and recent months are provisional. <strong>CSV exports begin with
         “#” comment lines</strong> carrying the dataset name, tier, as-of date, and key
         caveat — strip lines starting with <code>#</code> when parsing. Findings cards carry

@@ -149,7 +149,7 @@ DATA_TIER_VOCAB = [
 # available here.
 PROJECT_DESCRIPTION = (
     "Police-reported cyclist crash data, bikeway network quality, and City "
-    "Council accountability for Chicago, rebuilt weekly from the Chicago "
+    "Council accountability for Chicago, built from the Chicago "
     "Data Portal and other public sources.")
 
 # Concrete, always-present data endpoints (plus index.json itself, which
@@ -260,7 +260,7 @@ _ENDPOINTS = [
                         "wards, status, and a link to the official record."),
         "example_questions": [
             "What bike-safety ordinances has City Council introduced recently?",
-            "Which alderman sponsored the most bike-safety legislation?",
+            "Which bike-safety measures did City Council pass?",
         ],
     },
     {
@@ -1150,7 +1150,7 @@ _SKILL_STRINGS = {
         "200 is not a definitive changed; see "
         "errors.on_a_200_from_a_conditional_get, and compare the sha256 in files[] "
         "before acting on one. Do NOT re-fetch on every _meta.generated_at change: "
-        "generated_at moves with the weekly data rebuild and says nothing about "
+        "generated_at moves with every data rebuild and says nothing about "
         "whether this guide moved."),
     "source_of_truth": (
         f"Generated from .claude/skills/{SKILL_NAME}/ in the source repository. "

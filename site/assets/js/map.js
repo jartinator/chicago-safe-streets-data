@@ -12,9 +12,12 @@
   B.initPage("map.html");
 
   const map = L.map("map", { zoomSnap: 0.5 }).setView([41.87, -87.66], 11);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-    subdomains: "abcd", maxZoom: 19,
+  // OSM's own tiles: free, no key, attribution required. CARTO now returns
+  // "API KEY REQUIRED" tiles. ponytail: fine at this traffic; move to a keyed
+  // or self-hosted tile source if usage grows past the OSM tile policy.
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    maxZoom: 19,
   }).addTo(map);
 
   // Zoom-adaptive density rendering: below DETAIL_ZOOM, crashes
