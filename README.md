@@ -157,3 +157,9 @@ Merging to `main` triggers `.github/workflows/deploy.yml`
 (repo root), which publishes `site/` to GitHub Pages. One-time setup:
 repo **Settings → Pages → Source: "GitHub Actions"**. Data refresh arrives
 via reviewed PRs (scheduled or manual) — CI only ships what was committed.
+
+## License
+
+Code: [MIT](LICENSE). Data and writing this project creates:
+[CC BY 4.0](LICENSE-DATA.md). Source data keeps its owner's terms; see
+[`LICENSE-DATA.md`](LICENSE-DATA.md).
